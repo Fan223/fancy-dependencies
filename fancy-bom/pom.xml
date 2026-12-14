@@ -50,8 +50,8 @@
         <dynamic-datasource.version>4.6.0</dynamic-datasource.version>
         <druid.version>1.2.28</druid.version>
 
-        <redisson.version>4.8.0</redisson.version>
-        <spring-boot-admin.version>4.1.6</spring-boot-admin.version>
+        <redisson.version>4.9.0</redisson.version>
+        <spring-boot-admin.version>4.2.0</spring-boot-admin.version>
         <curator.version>5.9.0</curator.version>
         <xxl-job.version>3.5.0</xxl-job.version>
 
